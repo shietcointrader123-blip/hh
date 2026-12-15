@@ -1,0 +1,6 @@
+services:
+  funkyshop-bot:
+    build: .
+    container_name: funkyshop-bot
+    restart: unless-stopped        # survives crashes and server reboots
+    env_file: .env                 # reads BOT_TOKEN, MINIAPP_URL, USDT_ADDRESS, ...

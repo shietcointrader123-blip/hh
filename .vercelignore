@@ -1,0 +1,11 @@
+# Keep backend + secrets OUT of any Vercel deploy
+.env
+.env.*
+*.py
+Dockerfile
+docker-compose.yml
+funkyshop.service
+run.sh
+run_bot.bat
+bot_log.txt
+README.md

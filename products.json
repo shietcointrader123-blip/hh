@@ -1,0 +1,124 @@
+{
+  "currency": "USDT",
+  "categories": [
+    {
+      "id": "ccc",
+      "name": "CCC",
+      "emoji": "🍬"
+    },
+    {
+      "id": "bb",
+      "name": "BB",
+      "emoji": "🫐"
+    },
+    {
+      "id": "BO",
+      "name": "- Silver",
+      "emoji": "🛒"
+    }
+  ],
+  "products": [
+    {
+      "id": "ccc100",
+      "cat": "ccc",
+      "name": "CCC 100g",
+      "desc": "100g pack.",
+      "price": 500,
+      "emoji": "🍬"
+    },
+    {
+      "id": "ccc500",
+      "cat": "ccc",
+      "name": "CCC 500g",
+      "desc": "500g pack.",
+      "price": 3800,
+      "emoji": "🍬"
+    },
+    {
+      "id": "ccc1000",
+      "cat": "ccc",
+      "name": "CCC 1kg",
+      "desc": "1kg bag.",
+      "price": 17000,
+      "emoji": "🍬"
+    },
+    {
+      "id": "ccc2000",
+      "cat": "ccc",
+      "name": "CCC 2kg",
+      "desc": "2kg bag.",
+      "price": 27000,
+      "emoji": "🍬"
+    },
+    {
+      "id": "bb100",
+      "cat": "bb",
+      "name": "BB 100g",
+      "desc": "100g pack.",
+      "price": 600,
+      "emoji": "🫐"
+    },
+    {
+      "id": "bb500",
+      "cat": "bb",
+      "name": "BB 500g",
+      "desc": "500g pack.",
+      "price": 1200,
+      "emoji": "🫐"
+    },
+    {
+      "id": "bb1000",
+      "cat": "bb",
+      "name": "BB 1kg",
+      "desc": "1kg bag.",
+      "price": 5500,
+      "emoji": "🫐"
+    },
+    {
+      "id": "bb2000",
+      "cat": "bb",
+      "name": "BB 2kg",
+      "desc": "2kg bag.",
+      "price": 10000,
+      "emoji": "🫐"
+    },
+    {
+      "id": "Bo10",
+      "cat": "BO",
+      "name": "Bo Silvr 100",
+      "desc": "",
+      "price": 100,
+      "emoji": "🛒"
+    }
+  ],
+  "reviews": [
+    {
+      "name": "Alex ⭐⭐⭐⭐⭐",
+      "text": "Fast delivery, fresh candy. Will order again!"
+    },
+    {
+      "name": "Mika ⭐⭐⭐⭐⭐",
+      "text": "Smooth USDT payment, great bulk prices."
+    },
+    {
+      "name": "@oolb1337 (💙bl00💙) ⭐⭐⭐⭐⭐",
+      "text": "Very good quality and quick drops"
+    },
+    {
+      "name": "@oolb1337 (💙bl00💙) ⭐⭐⭐⭐⭐",
+      "text": "Bo amazing"
+    },
+    {
+      "name": "@McwhiteCentral (𝕸𝖈𝖂𝖍𝖎𝖙𝖊) ⭐⭐⭐⭐⭐",
+      "text": "great"
+    },
+    {
+      "name": "Anonymous ⭐⭐⭐⭐⭐",
+      "text": "kk"
+    },
+    {
+      "name": "Anonymous ⭐⭐⭐⭐⭐",
+      "text": "Great weed"
+    }
+  ]
+}

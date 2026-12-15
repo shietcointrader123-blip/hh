@@ -1,0 +1,21 @@
+# systemd service for 24/7 hosting on a Linux VPS (no Docker).
+# 1. Edit the two paths + User below to match your server.
+# 2. sudo cp funkyshop.service /etc/systemd/system/funkyshop.service
+# 3. sudo systemctl daemon-reload && sudo systemctl enable --now funkyshop
+# Logs:  journalctl -u funkyshop -f
+
+[Unit]
+Description=FUNKY SHOP Telegram bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=youruser
+WorkingDirectory=/home/youruser/telegram-shop
+ExecStart=/usr/bin/python3 /home/youruser/telegram-shop/bot.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
